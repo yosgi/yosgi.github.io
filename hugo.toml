@@ -62,7 +62,7 @@ enableGitInfo = true
   [[languages.en.params.projects]]
     name = "Evo! Partner Expedition"
     image = "/images/projects/evo-boss-en.png"
-    article = "/post/how-to-play-evo-partner-expedition/"
+    article = "/post/vibe-coding-games-record"
     home = true
     url = "https://evo-expedition.pages.dev/"
     icon = ""
@@ -70,7 +70,7 @@ enableGitInfo = true
   [[languages.en.params.projects]]
     name = "Pokémon Rumblefield"
     image = "/images/projects/pokemon-rumblefield-showcase.png"
-    article = "/post/pokemon-rumblefield/"
+    article = "/post/vibe-coding-games-record"
     home = true
     url = "https://creature-arena.pages.dev/"
     icon = ""
@@ -78,7 +78,7 @@ enableGitInfo = true
   [[languages.en.params.projects]]
     name = "Werewolf AI"
     image = "/images/projects/werewolf-showcase.svg"
-    article = "/post/how-to-play-werewolf-ai/"
+    article = "/post/vibe-coding-games-record"
     url = "https://werewolf-ai-etn.pages.dev/"
     icon = ""
     description = "A Werewolf social-deduction game played with AI players, built on discussion, voting, and hidden roles"
@@ -86,7 +86,7 @@ enableGitInfo = true
   [[languages.en.params.projects]]
     name = "Our Little Shire"
     image = "/images/projects/our-little-shire-exploring.jpg"
-    article = "/post/i-made-a-small-3d-game-with-ai/"
+    article = "/post/vibe-coding-games-record"
     home = true
     url = "https://shire.siqi-liu.com/"
     icon = ""
@@ -140,7 +140,7 @@ enableGitInfo = true
   [[languages.zh.params.projects]]
     name = "进化！伙伴远征队"
     image = "/images/projects/evo-boss-zh.png"
-    article = "/post/进化-伙伴远征队-怎么玩/"
+    article = "/post/vibe-coding-games-record"
     home = true
     url = "https://evo-expedition.pages.dev/"
     icon = ""
@@ -148,7 +148,7 @@ enableGitInfo = true
   [[languages.zh.params.projects]]
     name = "Pokémon Rumblefield"
     image = "/images/projects/pokemon-rumblefield-showcase.png"
-    article = "/post/pokemon-rumblefield/"
+    article = "/post/vibe-coding-games-record"
     home = true
     url = "https://creature-arena.pages.dev/"
     icon = ""
@@ -156,7 +156,7 @@ enableGitInfo = true
   [[languages.zh.params.projects]]
     name = "狼人杀 AI"
     image = "/images/projects/werewolf-showcase-zh.svg"
-    article = "/post/狼人杀-ai-怎么玩/"
+    article = "/post/vibe-coding-games-record"
     url = "https://werewolf-ai-etn.pages.dev/"
     icon = ""
     description = "和 AI 玩家一起玩的狼人杀，在发言与投票中推理身份"
@@ -164,7 +164,7 @@ enableGitInfo = true
   [[languages.zh.params.projects]]
     name = "我们的夏尔"
     image = "/images/projects/our-little-shire-exploring.jpg"
-    article = "/post/我用-ai-做了一个小小的-3d-游戏/"
+    article = "/post/vibe-coding-games-record"
     home = true
     url = "https://shire.siqi-liu.com/"
     icon = ""
